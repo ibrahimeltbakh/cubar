@@ -47,7 +47,7 @@ const products = [
         id: 5,
         title: "title5",
         imgSrc: "product.jpg",
-        price: "976.33",
+        price: "996.33",
         stock: 14,
         reviews: {
             rate: 4,
@@ -69,7 +69,7 @@ const products = [
         id: 7,
         title: "title7",
         imgSrc: "product.jpg",
-        price: "976.33",
+        price: "876.33",
         stock: 60,
         reviews: {
             rate: 4,
@@ -83,7 +83,7 @@ const products = [
         price: "976.33",
         stock: 7,
         reviews: {
-            rate: 4,
+            rate: 5,
             count: 5
         }
     },

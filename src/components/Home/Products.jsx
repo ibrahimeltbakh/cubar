@@ -1,11 +1,11 @@
 import React from "react";
 import Slider from "react-slick";
 import { v4 as uuidv4 } from "uuid";
-import ProductCard from "../Cards/ProductCard";
+import ProductCard from "../Cards/Home/ProductCard";
 import { IoIosArrowBack } from "react-icons/io";
 import { IoIosArrowForward } from "react-icons/io";
-import products from "./ProductsForTest";
-import RecentlyViewed from "../Cards/recentlyViewed";
+import products from "../ProductsForTest";
+import RecentlyViewed from "../Cards/Home/RecentlyViewed";
 
 export default function Products({
   title,

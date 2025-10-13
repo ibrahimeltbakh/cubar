@@ -1,7 +1,9 @@
 import React from "react";
-import ProductOnSale from "./../Cards/productOnSale";
-import products from "../Home/ProductsForTest";
+
+import products from "../ProductsForTest";
 import { v4 as uuid4 } from "uuid";
+import ProductOnSale from "./../Cards/Home/productOnSale";
+
 export default function FlashSale() {
   let newProducts = [];
   newProducts.push(products[0], products[1]);

@@ -5,12 +5,12 @@ import Products from "../components/Home/products";
 import FlashSale from "../components/Home/FlashSale";
 import StoreBenefits from "./../components/Home/StoreBenefits/StoreBenefits";
 import Reviews from "../components/Home/Reviews/Reviews";
-
+import brand from "../components/brandsForTest";
 export default function Home() {
   return (
     <main>
       <Hero />
-      <Brands />
+      <Brands brands={brand} />
       <Products title={"وصل حديثا"} sale={false} addButton={false} />
       <FlashSale />
       <Products

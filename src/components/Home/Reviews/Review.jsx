@@ -3,7 +3,6 @@ import { IoStar } from "react-icons/io5";
 import { v4 as uuid4 } from "uuid";
 
 export default function Review({ review }) {
-  console.log(review);
   return (
     <section
       dir="rtl"
